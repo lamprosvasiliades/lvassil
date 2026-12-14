@@ -1,0 +1,644 @@
+media:
+  - name: images
+    label: Profile & Images
+    input: public/assets
+    output: /assets
+    categories: [image]
+  - name: cv
+    label: CV PDF Files
+    input: public/cv
+    output: /cv
+    extensions: [pdf]
+
+components:
+  localized_text:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: string
+        required: true
+      - name: gr
+        label: Ελληνικά
+        type: string
+        required: true
+  localized_textarea:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: text
+        required: true
+      - name: gr
+        label: Ελληνικά
+        type: text
+        required: true
+
+content:
+  - name: profile
+    label: Profile, Bio & Metrics
+    type: file
+    path: src/data/content/profile.json
+    operations:
+      delete: false
+    fields:
+      - name: name
+        label: Short Name
+        component: localized_text
+      - name: honorificTitle
+        label: Full Display Name (with Dr.)
+        component: localized_text
+      - name: role
+        label: Academic Title
+        component: localized_text
+      - name: specialization
+        label: Specialization
+        component: localized_text
+      - name: department
+        label: Department
+        component: localized_text
+      - name: division
+        label: Division
+        component: localized_text
+      - name: institution
+        label: Institution
+        component: localized_text
+      - name: labName
+        label: Laboratory Name
+        component: localized_text
+      - name: labUrl
+        label: Laboratory Website URL
+        type: string
+      - name: photoUrl
+        label: Profile Photo
+        type: image
+        options:
+          media: images
+      - name: address
+        label: Office Address
+        component: localized_text
+      - name: officePhone
+        label: Office Phone
+        type: string
+      - name: email
+        label: University Email
+        type: string
+      - name: shortTagline
+        label: Short Tagline
+        component: localized_text
+      - name: bio
+        label: Short Bio (Hero Paragraph)
+        component: localized_textarea
+      - name: metrics
+        label: Key Metrics (Citations, Publications, Projects)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: string
+          - name: value
+            label: Number
+            type: number
+            required: true
+          - name: suffix
+            label: Suffix (e.g. +)
+            type: string
+          - name: label
+            label: Metric Label
+            component: localized_text
+          - name: detail
+            label: Metric Sub-detail (e.g. h-index)
+            component: localized_text
+      - name: cvDocuments
+        label: Downloadable CV PDFs
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: string
+          - name: label
+            label: Button Label
+            component: localized_text
+          - name: meta
+            label: Date / Pages Note
+            component: localized_text
+          - name: href
+            label: PDF File
+            type: file
+            options:
+              media: cv
+          - name: filename
+            label: Download Filename (.pdf)
+            type: string
+      - name: profileLinks
+        label: Academic Profile Links
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Type
+            type: select
+            options:
+              values: [scholar, scopus, wos, orcid, lab]
+          - name: label
+            label: Platform Name
+            type: string
+          - name: sublabel
+            label: Short Metric / ID
+            type: string
+          - name: url
+            label: Profile URL
+            type: string
+      - name: researchInterests
+        label: Research Interests
+        component: localized_text
+        list: true
+
+  - name: publications_group
+    label: Publications
+    type: group
+    items:
+      - name: publications_recent
+        label: Recent Publications (2024+)
+        type: file
+        path: src/data/content/publications_recent.json
+        list: true
+        operations:
+          delete: false
+        fields:
+          - name: year
+            label: Year
+            type: number
+            required: true
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - { value: journal, label: Refereed Journal }
+                - { value: conference_full, label: Conference Proceedings (Full Paper) }
+                - { value: conference_abstract, label: Conference Abstract }
+                - { value: book_chapter, label: Book Chapter / Special Edition }
+                - { value: presentation, label: Presentation / Workshop }
+                - { value: theses, label: Thesis }
+          - name: authors
+            label: Authors
+            type: string
+            required: true
+          - name: title
+            label: Title
+            type: text
+            required: true
+          - name: venue
+            label: Journal / Conference / Publisher
+            type: text
+            required: true
+          - name: url
+            label: DOI / External URL
+            type: string
+          - name: selected
+            label: Featured in "Selected Publications"
+            type: boolean
+            default: false
+          - name: status
+            label: Status (leave empty if published)
+            type: select
+            options:
+              values:
+                - { value: "", label: Published }
+                - { value: under_review, label: Under Review / In Press }
+          - name: id
+            label: ID (optional)
+            type: string
+
+      - name: publications_archive
+        label: Publications Archive (1995–2023)
+        type: file
+        path: src/data/content/publications_archive.json
+        list: true
+        operations:
+          delete: false
+        fields:
+          - name: year
+            label: Year
+            type: number
+            required: true
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - { value: journal, label: Refereed Journal }
+                - { value: conference_full, label: Conference Proceedings (Full Paper) }
+                - { value: conference_abstract, label: Conference Abstract }
+                - { value: book_chapter, label: Book Chapter / Special Edition }
+                - { value: presentation, label: Presentation / Workshop }
+                - { value: theses, label: Thesis }
+          - name: authors
+            label: Authors
+            type: string
+            required: true
+          - name: title
+            label: Title
+            type: text
+            required: true
+          - name: venue
+            label: Journal / Conference / Publisher
+            type: text
+            required: true
+          - name: url
+            label: DOI / External URL
+            type: string
+          - name: selected
+            label: Featured in "Selected Publications"
+            type: boolean
+            default: false
+          - name: status
+            label: Status (leave empty if published)
+            type: select
+            options:
+              values:
+                - { value: "", label: Published }
+                - { value: under_review, label: Under Review / In Press }
+          - name: id
+            label: ID (optional)
+            type: string
+
+  - name: projects
+    label: Research Projects
+    type: file
+    path: src/data/content/projects.json
+    list: true
+    operations:
+      delete: false
+    fields:
+      - name: acronym
+        label: Acronym (optional)
+        type: string
+      - name: title
+        label: Project Title
+        component: localized_text
+      - name: funding
+        label: Funding Body / Programme
+        component: localized_text
+      - name: code
+        label: Project / Grant Code (optional)
+        type: string
+      - name: period
+        label: Period Label (e.g. Apr 2026 – Mar 2030)
+        type: string
+        required: true
+      - name: startYear
+        label: Start Year
+        type: number
+        required: true
+      - name: endYear
+        label: End Year
+        type: number
+        required: true
+      - name: status
+        label: Status
+        type: select
+        required: true
+        options:
+          values:
+            - { value: active, label: Active }
+            - { value: completed, label: Completed }
+      - name: scope
+        label: Funding Scope
+        type: select
+        required: true
+        options:
+          values:
+            - { value: european, label: European / International }
+            - { value: national, label: National / Regional }
+      - name: role
+        label: Role (e.g. PI / Coordinator, optional)
+        component: localized_text
+      - name: url
+        label: Project Website URL (optional)
+        type: string
+      - name: featured
+        label: Featured
+        type: boolean
+        default: false
+      - name: id
+        label: ID (optional)
+        type: string
+
+  - name: teaching
+    label: Teaching & Supervision
+    type: file
+    path: src/data/content/teaching.json
+    operations:
+      delete: false
+    fields:
+      - name: courses
+        label: Courses
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Course Title
+            component: localized_text
+          - name: level
+            label: Level
+            type: select
+            required: true
+            options:
+              values:
+                - { value: undergraduate, label: Undergraduate }
+                - { value: postgraduate, label: Postgraduate }
+                - { value: seminar, label: Seminar }
+          - name: status
+            label: Status
+            type: select
+            required: true
+            options:
+              values:
+                - { value: current, label: Current }
+                - { value: past, label: Previous Academic Years }
+          - name: program
+            label: Postgraduate Program (optional)
+            component: localized_text
+          - name: period
+            label: Semester & Years
+            component: localized_text
+          - name: notes
+            label: Teaching Notes (optional)
+            component: localized_text
+          - name: eclassUrl
+            label: eClass URL (optional)
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: mobilities
+        label: Erasmus+ Teaching Mobility
+        type: object
+        list: true
+        fields:
+          - name: period
+            label: Dates
+            type: string
+          - name: institution
+            label: Host Institution
+            type: string
+          - name: location
+            label: City & Country
+            component: localized_text
+          - name: program
+            label: Program
+            component: localized_text
+          - name: hours
+            label: Teaching Hours
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: theses
+        label: Thesis Supervisions (PhD, MSc, Diploma)
+        type: object
+        list: true
+        fields:
+          - name: level
+            label: Degree Level
+            type: select
+            required: true
+            options:
+              values:
+                - { value: phd, label: Ph.D. Dissertation }
+                - { value: msc, label: M.Sc. Thesis }
+                - { value: diploma, label: Undergraduate Diploma Thesis }
+          - name: student
+            label: Student Name
+            type: string
+            required: true
+          - name: year
+            label: Year / Period
+            type: string
+            required: true
+          - name: title
+            label: Thesis Title
+            type: text
+            required: true
+          - name: program
+            label: Program / Department (optional)
+            type: string
+          - name: ongoing
+            label: Ongoing (In Progress)
+            type: boolean
+            default: false
+          - name: id
+            label: ID (optional)
+            type: string
+
+  - name: experience
+    label: Career, Education & Awards
+    type: file
+    path: src/data/content/experience.json
+    operations:
+      delete: false
+    fields:
+      - name: timeline
+        label: Timeline Entries
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - { value: academic, label: Academic }
+                - { value: education, label: Education }
+                - { value: administrative, label: Administrative }
+                - { value: consulting, label: Consulting }
+                - { value: awards, label: Awards }
+          - name: period
+            label: Period
+            component: localized_text
+          - name: title
+            label: Role / Degree / Award Title
+            component: localized_text
+          - name: organization
+            label: Institution / Organization
+            component: localized_text
+          - name: location
+            label: Location (optional)
+            component: localized_text
+          - name: badge
+            label: Highlight Badge (optional)
+            component: localized_text
+          - name: summary
+            label: Summary
+            component: localized_textarea
+          - name: details
+            label: Expandable Detail Bullets (optional)
+            component: localized_textarea
+            list: true
+          - name: url
+            label: External Link (optional)
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: consultingStudies
+        label: Selected Consulting & Engineering Studies
+        type: object
+        list: true
+        fields:
+          - name: year
+            label: Year
+            type: string
+            required: true
+          - name: title
+            label: Study Title
+            component: localized_text
+          - name: client
+            label: Client / Authority
+            component: localized_text
+          - name: role
+            label: Role
+            component: localized_text
+          - name: id
+            label: ID (optional)
+            type: string
+
+  - name: service_skills
+    label: Service, Editorial & Skills
+    type: file
+    path: src/data/content/serviceAndSkills.json
+    operations:
+      delete: false
+    fields:
+      - name: editorialBoards
+        label: Editorial Boards
+        type: object
+        list: true
+        fields:
+          - name: journal
+            label: Journal
+            type: string
+          - name: period
+            label: Period
+            component: localized_text
+          - name: url
+            label: URL
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: specialIssues
+        label: Guest Editor — Special Issues
+        type: object
+        list: true
+        fields:
+          - name: journal
+            label: Journal
+            type: string
+          - name: title
+            label: Special Issue Title
+            type: text
+          - name: url
+            label: URL
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: costActions
+        label: COST Actions
+        type: object
+        list: true
+        fields:
+          - name: code
+            label: COST Code
+            type: string
+          - name: title
+            label: Action Title
+            type: text
+          - name: role
+            label: Role
+            component: localized_text
+          - name: period
+            label: Period
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: conferenceCommittees
+        label: Conference Organizing Committees
+        type: object
+        list: true
+        fields:
+          - name: year
+            label: Year
+            type: number
+          - name: title
+            label: Conference Title
+            type: text
+          - name: dateLocation
+            label: Date & Location
+            type: string
+          - name: url
+            label: URL (optional)
+            type: string
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: reviewerJournals
+        label: Reviewer Journals
+        type: string
+        list: true
+      - name: researchEvaluations
+        label: Research Proposal Evaluator Roles
+        component: localized_textarea
+        list: true
+      - name: scientificSocieties
+        label: Scientific & Professional Societies
+        type: object
+        list: true
+        fields:
+          - name: acronym
+            label: Acronym
+            type: string
+          - name: name
+            label: Full Name
+            component: localized_text
+          - name: url
+            label: URL (optional)
+            type: string
+      - name: skillGroups
+        label: Technical Skill Groups
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Category Title
+            component: localized_text
+          - name: items
+            label: Tools / Languages
+            type: string
+            list: true
+          - name: id
+            label: ID (optional)
+            type: string
+      - name: languagesList
+        label: Languages
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Language
+            component: localized_text
+          - name: level
+            label: Proficiency
+            component: localized_text
+      - name: summerSchoolInfo
+        label: Specialized Training / Summer School
+        component: localized_textarea

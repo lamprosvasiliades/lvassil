@@ -1,0 +1,247 @@
+[
+  {
+    "id": "journal-49",
+    "category": "journal",
+    "year": 2026,
+    "authors": "Iliadis, C., Cusicanqui, J.P., Galiatsatou, P., Vasiliades, L., Glenis, V., & Kilsby, C.",
+    "title": "Development of Synthetic Storm Drain Networks for Urban Flood Risk Modelling in Data-Limited Areas",
+    "venue": "Journal of Flood Risk Management (revised version submitted for review and possible publication)",
+    "url": "http://dx.doi.org/10.2139/ssrn.5940924",
+    "selected": true,
+    "status": "under_review"
+  },
+  {
+    "id": "journal-50",
+    "category": "journal",
+    "year": 2026,
+    "authors": "Billios, M., Vasiliades, L., & Tsoukalas, I.",
+    "title": "Regional frequency analysis to data-scarce regions using gridded rainfall products",
+    "venue": "Water Resources Management (submitted for review and possible publication).",
+    "status": "under_review"
+  },
+  {
+    "id": "journal-51",
+    "category": "journal",
+    "year": 2026,
+    "authors": "Billios, M., Tsoukalas, I., & Vasiliades, L.",
+    "title": "Probability distributions of sub-daily rainfall across timescales: A global evaluation",
+    "venue": "Journal of Hydrology (submitted for review and possible publication).",
+    "status": "under_review"
+  },
+  {
+    "id": "conference_full-88",
+    "category": "conference_full",
+    "year": 2026,
+    "authors": "Loukas, A., Sidiropoulos, P., Dercas, N., Vasiliades, L., Lyra A., Papaioannou, G.",
+    "title": "Evaluation of the hydraulic and flood protection works response to the flood caused by the “Daniel” Medicane at Western Thessaly Region, Greece",
+    "venue": "E-proceedings of the 4th International Conference on Natural Hazards & Infrastructure (ICONHIC2026), Chania, Greece, 29 June - 2 July 2026."
+  },
+  {
+    "id": "conference_full-89",
+    "category": "conference_full",
+    "year": 2026,
+    "authors": "Iliadis, C., Vasiliades, L., Glenis, V.",
+    "title": "When storm ‘Daniel’ hit Volos: A new story of urban flood exposure",
+    "venue": "E-proceedings of the 4th International Conference on Natural Hazards & Infrastructure (ICONHIC2026), Chania, Greece, 29 June - 2 July 2026."
+  },
+  {
+    "id": "conference_abstract-70",
+    "category": "conference_abstract",
+    "year": 2026,
+    "authors": "Billios, M., I. Tsoukalas, and L. Vasiliades",
+    "title": "Beyond the Daily Scale: Probability Distributions for Extreme Sub-Daily Rainfall",
+    "venue": "10th International Electronic Conference on Water Sciences (abstract submitted).",
+    "status": "under_review"
+  },
+  {
+    "id": "journal-45",
+    "category": "journal",
+    "year": 2025,
+    "authors": "Billios, M., & Vasiliades, L.",
+    "title": "Regional Frequency Analysis of Annual Maximum Rainfall and Sampling Uncertainty Quantification",
+    "venue": "Environmental and Earth Sciences Proceedings, 32(1), 3",
+    "url": "https://doi.org/10.3390/eesp2025032003"
+  },
+  {
+    "id": "journal-46",
+    "category": "journal",
+    "year": 2025,
+    "authors": "Voudouris, S., Loukas, A., Sidiropoulos, P., & Vasiliades, L.",
+    "title": "Assessing the Vulnerability of Water Resources to Drought by Applying the Standardized Drought Vulnerability Index to the Lake Karla Basin",
+    "venue": "Environmental and Earth Sciences Proceedings, 32(1), 15",
+    "url": "https://doi.org/10.3390/eesp2025032015"
+  },
+  {
+    "id": "journal-47",
+    "category": "journal",
+    "year": 2025,
+    "authors": "Sidiropoulos, P., Papadomanolakis, A., Lyra, A., Mylopoulos, N., & Vasiliades, L.",
+    "title": "A Modelling Framework for the Hydraulic Simulation of a Water Distribution System Under Data Scarcity: Application in the City of Farsala, Greece",
+    "venue": "Applied Sciences, 15(11), 6124",
+    "url": "https://doi.org/10.3390/app15116124",
+    "selected": true
+  },
+  {
+    "id": "journal-48",
+    "category": "journal",
+    "year": 2025,
+    "authors": "Tsiara, C., Katsardi, V., Spiliotopoulos, G., & Vasiliades, L.",
+    "title": "Optimal and sustainable siting of offshore wind farms in Greece: Environmental considerations, cost analysis, and comparative evaluation of state-proposed development areas",
+    "venue": "Sustainable Energy Technologies and Assessments, 83, 104586",
+    "url": "https://doi.org/10.1016/j.seta.2025.104586"
+  },
+  {
+    "id": "book_chapter-9",
+    "category": "book_chapter",
+    "year": 2025,
+    "authors": "Βασιλειάδης, Λ., Γ. Τσακίρης",
+    "title": "Κεφάλαιο 20: Σύγχρονες Πρακτικές Τεχνικής Υδρολογίας",
+    "venue": "Σύγχρονη Τεχνική Υδρολογία, Γ. Τσακίρης (Υπεύθυνος Έκδοσης), Εκδόσεις Γρηγόρη, σελ. 697 – 737."
+  },
+  {
+    "id": "conference_full-81",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Tsiara, C., V. Katsardi, G. Spiliotopoulos, and L. Vasiliades",
+    "title": "Optimal siting of offshore wind farms in Greece: Methodology, cost surface & results; The case of Patraikos State-Proposed development area",
+    "venue": "E-Proceedings of the 3rd International Conference on Design and Management of Port, Coastal and Offshore Works - DMPCO 2025, 7-9 May 2025, Patra, Greece, 96-97."
+  },
+  {
+    "id": "conference_full-82",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Μπαλάφας Θ., Γεωργιάδου Β., Μπίλλιος Μ., Τσιάρα Χ., Κωστούλα Μ., Τζίμα Α., Πρεβενίου Χ., Σπηλιωτόπουλος Γ., Βασιλειάδης Λ., Κατσαρδή Β.",
+    "title": "Διαδικασίες Μεταφοράς Ιζημάτων στην Παραλία Χορευτό, Ζαγοράς Πηλίου",
+    "venue": "16ο Πανελλήνιο Συνέδριο Ελληνικής Υδροτεχνικής Ένωσης, Ξάνθη, 29-30 Μαΐου 2025."
+  },
+  {
+    "id": "conference_full-83",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Μπίλλιος Μ., Βασιλειάδης Λ.",
+    "title": "Επίδραση της Ευαισθησίας των Παραμέτρων Ομαδοποίησης στην Ακρίβεια της Περιοχικής Ανάλυσης Ακραίων Βροχοπτώσεων",
+    "venue": "16ο Πανελλήνιο Συνέδριο Ελληνικής Υδροτεχνικής Ένωσης, Ξάνθη, 29-30 Μαΐου 2025."
+  },
+  {
+    "id": "conference_full-84",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Iliadis, C., P. Galiatsatou, J.P. De La Fuente Cusicanqui, L. Vasiliades, V. Glenis, C. G. Kilsby",
+    "title": "Urban flood management considering a Bayesian approach to analyse extreme rainfall events",
+    "venue": "13th World Congress on Water Resources and Environment (EWRA 2025), Palermo, Italy, 24 - 28 June 2025."
+  },
+  {
+    "id": "conference_full-85",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Vasiliades, L., I. Mastraftsis",
+    "title": "Assessing streamflow uncertainty in mountainous watersheds: a comparative study of two monthly rainfall-runoff models",
+    "venue": "13th World Congress on Water Resources and Environment (EWRA 2025), Palermo, Italy, 24 - 28 June 2025."
+  },
+  {
+    "id": "conference_full-86",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Billios, M., Vasiliades, L.",
+    "title": "Parameter sensitivity in network-based clustering: Implications for regional frequency analysis of extreme rainfallls",
+    "venue": "13th World Congress on Water Resources and Environment (EWRA 2025), Palermo, Italy, 24 - 28 June 2025."
+  },
+  {
+    "id": "conference_full-87",
+    "category": "conference_full",
+    "year": 2025,
+    "authors": "Mike, S., M. Ntoi, A. Lyra, G. Tziatzios, N. Mylopoulos, A. Loukas, L. Vasiliades, P. Sidiropoulos",
+    "title": "Urban flood management considering a Bayesian approach to analyse extreme rainfall events",
+    "venue": "13th World Congress on Water Resources and Environment (EWRA 2025), Palermo, Italy, 24 - 28 June 2025."
+  },
+  {
+    "id": "conference_abstract-69",
+    "category": "conference_abstract",
+    "year": 2025,
+    "authors": "Billios, M., L. Vasiliades, and I. Tsoukalas",
+    "title": "Optimizing Pooling Regions for Rainfall Frequency Analysis Using Genetic Algorithms in Complex Networks",
+    "venue": "E-Proceedings of the 9th International Electronic Conference on Water Sciences, 11–14 November 2025, MDPI: Basel, Switzerland",
+    "url": "https://sciforum.net/paper/view/26291"
+  },
+  {
+    "id": "presentation-19",
+    "category": "presentation",
+    "year": 2025,
+    "authors": "Βασιλειάδης, Λ.",
+    "title": "Προτάσεις προσαρμογής στη Κλιματική Αλλαγή των Κανονισμών Μελετών Υδραυλικών και Εγγειοβελτιωτικών έργων",
+    "venue": "Ημερίδες Ενημέρωσης Έργου «Ενίσχυση της Ανθεκτικότητας των Πόλεων έναντι του Πλημμυρικού Κινδύνου σε Συνθήκες Κλιματικής Αλλαγής» Οργάνωση: Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης, Εθνικό Μετσόβιο Πολυτεχνείο, Πανεπιστήμιο Θεσσαλίας. Βόλος 21 Φεβρουαρίου 2025 - Θεσσαλονίκη 21 Μαρτίου 2025 – Αθήνα 11 Απριλίου 2025",
+    "url": "https://ucfr.gr/"
+  },
+  {
+    "id": "presentation-20",
+    "category": "presentation",
+    "year": 2025,
+    "authors": "Βασιλειάδης, Λ.",
+    "title": "Προτάσεις προσαρμογής στη Κλιματική Αλλαγή των Κανονισμών Μελετών Υδραυλικών και Εγγειοβελτιωτικών έργων",
+    "venue": "Ημερίδα με θέμα: «Αντιπλημμυρικός Σχεδιασμός Αστικών και Αγροτικών Περιοχών - Παραδείγματα και Εφαρμογές στη Θράκη» Οργάνωση: Περιφερειακό Τμήμα Θράκης του Τεχνικού Επιμελητηρίου Ελλάδας. Κομοτηνή, 13 Οκτωβρίου 2025",
+    "url": "https://teethrakis.gr/enimerosi/anakoinoseis/imerida-tee-thrakis-antiplimmyrikos-shediasmos-astikon-kai-agrotikon"
+  },
+  {
+    "id": "journal-42",
+    "category": "journal",
+    "year": 2024,
+    "authors": "Lyra, A., Loukas, A., Sidiropoulos, P., Vasiliades, L.",
+    "title": "Climate Change Impacts on Nitrate Leaching and Groundwater Nitrate Dynamics Using a Holistic Approach and Med-CORDEX Climatic Models",
+    "venue": "Water 16, 465",
+    "url": "https://doi.org/10.3390/w16030465",
+    "selected": true
+  },
+  {
+    "id": "journal-43",
+    "category": "journal",
+    "year": 2024,
+    "authors": "Balafas, T., Georgiadou, V., Billios, M., Tsiara, C., Kostoula, M., Tzima, A., Preveniou, C., Spiliotopoulos, G., Vasiliades, L., Katsardi, V.",
+    "title": "Shoreline Dynamics and Sediment Transport Processes at Chorefto Beach, Pelion: Insights for Sustainable Coastal Management",
+    "venue": "Technical Annals 1(7)",
+    "url": "https://doi.org/10.12681/ta.39651"
+  },
+  {
+    "id": "journal-44",
+    "category": "journal",
+    "year": 2024,
+    "authors": "Billios, M., Vasiliades, L.",
+    "title": "A Network-Based Clustering Method to Ensure Homogeneity in Regional Frequency Analysis of Extreme Rainfall",
+    "venue": "Water 17, 38",
+    "url": "https://doi.org/10.3390/w17010038",
+    "selected": true
+  },
+  {
+    "id": "book_chapter-7",
+    "category": "book_chapter",
+    "year": 2024,
+    "authors": "Vasiliades, L.",
+    "title": "Hydrological Hazards (The 4Ms: Modelling, Monitoring, Management and Mitigation)",
+    "venue": "in: Elgar Encyclopedia of Water Policy, Economics and Management, Edward Elgar Publishing, 112–117",
+    "url": "https://doi.org/10.4337/9781802202946.00033"
+  },
+  {
+    "id": "book_chapter-8",
+    "category": "book_chapter",
+    "year": 2024,
+    "authors": "Μπίλλιος Μ., Λ. Βασιλειάδης",
+    "title": "Ανάλυση αβεβαιότητας στη χωρική παρεμβολή των παραμέτρων της γενικευμένης κατανομής ακραίων τιμών",
+    "venue": "Θέματα Δασολογίας και Διαχείρισης Περιβάλλοντος και Φυσικών Πόρων 16ος Τόμος: Αειφορική Διαχείριση Λεκανών Απορροής, σελ. 38 – 54."
+  },
+  {
+    "id": "presentation-17",
+    "category": "presentation",
+    "year": 2024,
+    "authors": "Βασιλειάδης, Λ., & N. Μυλόπουλος",
+    "title": "Προσομοίωση πλημμυρών και διαχείριση πλημμυρικού κινδύνου",
+    "venue": "Εσπερίδα με θέμα «Επιπτώσεις και διαχείριση πλημμυρικών φαινομένων από τις κακοκαιρίες Daniel και Elias στο δομημένο περιβάλλον» Οργάνωση: Πολυτεχνική Σχολή Πανεπιστημίου Θεσσαλίας, Τεχνικό Επιμελητήριο Ελλάδος Περιφερειακό Τμήμα Μαγνησίας, 31 Ιανουαρίου 2024."
+  },
+  {
+    "id": "presentation-18",
+    "category": "presentation",
+    "year": 2024,
+    "authors": "Βασιλειάδης, Λ.",
+    "title": "Προσομοίωση πλημμυρών και διαχείριση πλημμυρικού κινδύνου στη Θεσσαλία",
+    "venue": "Ημερίδα με θέμα «Πλημμυρικά φαινόμενα της Θεσσαλίας, επιπτώσεις και η μελλοντική αντιμετώπισή τους» Οργάνωση: Ελληνική Επιτροπή Υδρογεωλογίας (ΕΕΥ) της Ελληνικής Γεωλογικής Εταιρείας (ΕΓΕ), Τμήμα Γεωλογίας & Γεωπεριβάλλοντος του Εθνικού Καποδιστριακού Πανεπιστημίου Αθηνών (ΕΚΠΑ), 26 Μαρτίου 2024",
+    "url": "https://www.geosociety.gr/images/news_files/imerida-plimmyrika-fainomena-thessalias/vasiliades-imerida-plimmyrika-fainomena-thessalias.pdf"
+  }
+]
