@@ -155,16 +155,19 @@ async function fetchScopus(apiKey, instToken) {
   }
 
   const errors = [];
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-  // 1. Try Author Retrieval API (works with institutional IP or InstToken)
-  for (const view of ['ENHANCED', 'METRICS', 'STANDARD', 'LIGHT']) {
+  // Without an institutional token, call LIGHT first (avoids 429 burst from unentitled views)
+  const views = instToken
+    ? ['ENHANCED', 'METRICS', 'STANDARD', 'LIGHT']
+    : ['LIGHT', 'METRICS', 'STANDARD'];
+
+  for (let i = 0; i < views.length; i++) {
+    const view = views[i];
+    if (i > 0) await sleep(800);
     const url = `https://api.elsevier.com/content/author/author_id/${SCOPUS_AUTHOR_ID}?view=${view}`;
     const res = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
     const elsStatus = res.headers.get('x-els-status') || '';
-    if (res.status === 401 || res.status === 403) {
-      errors.push(`Author(${view}) HTTP ${res.status}${elsStatus ? ` [${elsStatus}]` : ''}`);
-      continue;
-    }
     if (!res.ok) {
       errors.push(`Author(${view}) HTTP ${res.status}${elsStatus ? ` [${elsStatus}]` : ''}`);
       continue;
@@ -184,10 +187,11 @@ async function fetchScopus(apiKey, instToken) {
     if (Number.isFinite(citations) && citations > 0) {
       return { citations, documents, hIndex, view: `AUTHOR_${view}` };
     }
-    errors.push(`Author(${view}) missing citation-count`);
+    errors.push(`Author(${view}) 200 OK but coredata keys=[${Object.keys(core).join(',')}]`);
   }
 
-  // 2. Fallback: Official Scopus Search API (STANDARD view works on free API keys outside institutional IPs)
+  // Fallback: Official Scopus Search API
+  await sleep(800);
   try {
     return await fetchScopusViaSearch(headers);
   } catch (err) {
