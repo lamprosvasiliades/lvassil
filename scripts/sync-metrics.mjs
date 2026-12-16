@@ -79,6 +79,72 @@ async function fetchGoogleScholar(apiKey) {
   return { citations, hIndex, i10Index };
 }
 
+export function computeHIndex(citationCounts) {
+  const sorted = [...citationCounts]
+    .map((n) => Number(n) || 0)
+    .sort((a, b) => b - a);
+  let h = 0;
+  for (let i = 0; i < sorted.length; i++) {
+    if (sorted[i] >= i + 1) h = i + 1;
+    else break;
+  }
+  return h;
+}
+
+async function fetchScopusViaSearch(headers) {
+  const pageSize = 25;
+  let start = 0;
+  let totalResults = null;
+  const citationCounts = [];
+
+  for (let page = 0; page < 20; page++) {
+    const url = new URL('https://api.elsevier.com/content/search/scopus');
+    url.searchParams.set('query', `AU-ID(${SCOPUS_AUTHOR_ID})`);
+    url.searchParams.set('view', 'STANDARD');
+    url.searchParams.set('count', String(pageSize));
+    url.searchParams.set('start', String(start));
+
+    const res = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
+    const elsStatus = res.headers.get('x-els-status') || '';
+    if (!res.ok) {
+      throw new Error(`Scopus Search API HTTP ${res.status}${elsStatus ? ` (${elsStatus})` : ''}`);
+    }
+
+    const payload = await res.json();
+    const sr = payload?.['search-results'];
+    if (!sr) {
+      throw new Error('Scopus Search API missing search-results');
+    }
+
+    if (totalResults === null) {
+      totalResults = Number(sr['opensearch:totalResults']) || 0;
+    }
+
+    const entries = Array.isArray(sr.entry) ? sr.entry : [];
+    if (entries.length === 0) break;
+
+    for (const entry of entries) {
+      if (entry.error) break;
+      citationCounts.push(Number(entry['citedby-count']) || 0);
+    }
+
+    start += entries.length;
+    if (start >= totalResults || entries.length < pageSize) break;
+  }
+
+  const citations = citationCounts.reduce((acc, n) => acc + n, 0);
+  if (citations <= 0) {
+    throw new Error(`Scopus Search API returned ${citationCounts.length} docs with 0 total citations`);
+  }
+
+  return {
+    citations,
+    documents: totalResults || citationCounts.length,
+    hIndex: computeHIndex(citationCounts),
+    view: 'SEARCH_STANDARD',
+  };
+}
+
 async function fetchScopus(apiKey, instToken) {
   const headers = {
     Accept: 'application/json',
@@ -88,24 +154,25 @@ async function fetchScopus(apiKey, instToken) {
     headers['X-ELS-Insttoken'] = instToken;
   }
 
-  // Try ENHANCED view first (includes h-index when entitled); fall back to STANDARD/METRICS
-  const views = ['ENHANCED', 'METRICS', 'STANDARD'];
-  let lastErr = null;
+  const errors = [];
 
-  for (const view of views) {
+  // 1. Try Author Retrieval API (works with institutional IP or InstToken)
+  for (const view of ['ENHANCED', 'METRICS', 'STANDARD', 'LIGHT']) {
     const url = `https://api.elsevier.com/content/author/author_id/${SCOPUS_AUTHOR_ID}?view=${view}`;
     const res = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
+    const elsStatus = res.headers.get('x-els-status') || '';
     if (res.status === 401 || res.status === 403) {
-      lastErr = `Elsevier view=${view} HTTP ${res.status}`;
+      errors.push(`Author(${view}) HTTP ${res.status}${elsStatus ? ` [${elsStatus}]` : ''}`);
       continue;
     }
     if (!res.ok) {
-      throw new Error(`Elsevier API HTTP ${res.status}: ${await res.text()}`);
+      errors.push(`Author(${view}) HTTP ${res.status}${elsStatus ? ` [${elsStatus}]` : ''}`);
+      continue;
     }
     const payload = await res.json();
     const record = payload?.['author-retrieval-response']?.[0];
     if (!record) {
-      lastErr = `Elsevier view=${view} missing author-retrieval-response`;
+      errors.push(`Author(${view}) missing response`);
       continue;
     }
 
@@ -114,15 +181,20 @@ async function fetchScopus(apiKey, instToken) {
     const documents = core['document-count'] != null ? Number(core['document-count']) : null;
     const hIndex = record['h-index'] != null ? Number(record['h-index']) : null;
 
-    if (!Number.isFinite(citations) || citations <= 0) {
-      lastErr = `Elsevier view=${view} missing valid citation-count`;
-      continue;
+    if (Number.isFinite(citations) && citations > 0) {
+      return { citations, documents, hIndex, view: `AUTHOR_${view}` };
     }
-
-    return { citations, documents, hIndex, view };
+    errors.push(`Author(${view}) missing citation-count`);
   }
 
-  throw new Error(lastErr || 'Failed to retrieve Scopus author metrics');
+  // 2. Fallback: Official Scopus Search API (STANDARD view works on free API keys outside institutional IPs)
+  try {
+    return await fetchScopusViaSearch(headers);
+  } catch (err) {
+    errors.push(err.message);
+  }
+
+  throw new Error(errors.join(' | '));
 }
 
 export function applyMetricsUpdate(profile, { scholar, scopus, now = new Date() }) {
