@@ -110,15 +110,15 @@
   "metrics": [
     {
       "id": "scholar-citations",
-      "value": 3930,
-      "suffix": "+",
+      "value": 4001,
+      "suffix": "",
       "label": {
         "en": "Google Scholar Citations",
         "gr": "Αναφορές Google Scholar"
       },
       "detail": {
-        "en": "h-index: 28 · i10-index: 39",
-        "gr": "h-index: 28 · i10-index: 39"
+        "en": "h-index: 28 · i10-index: 41",
+        "gr": "h-index: 28 · i10-index: 41"
       }
     },
     {
@@ -162,8 +162,8 @@
     }
   ],
   "metricsFootnote": {
-    "en": "Bibliometric indicators as reported in CV (September 2026).",
-    "gr": "Βιβλιομετρικοί δείκτες σύμφωνα με το βιογραφικό σημείωμα (Σεπτέμβριος 2026)."
+    "en": "Bibliometric indicators automatically synced via Google Scholar (16 Dec 2026).",
+    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar (16 Δεκ 2026)."
   },
   "researchInterests": [
     {
