@@ -47,6 +47,7 @@ export interface ProfileData {
   profileLinks: ProfileLink[];
   cvDocuments: CvDocument[];
   metrics: KeyMetric[];
+  metricsFootnote?: LocalizedText;
   researchInterests: LocalizedText[];
 }
 

@@ -110,6 +110,9 @@ content:
           - name: detail
             label: Metric Sub-detail (e.g. h-index)
             component: localized_text
+      - name: metricsFootnote
+        label: Metrics Source / Last Updated Note
+        component: localized_text
       - name: cvDocuments
         label: Downloadable CV PDFs
         type: object

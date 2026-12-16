@@ -36,3 +36,16 @@ npm run build    # TypeScript check + production build
 ```
 
 Any push to `main` triggers `.github/workflows/deploy.yml` to build and publish automatically to GitHub Pages.
+
+---
+
+## Αυτόματος Συγχρονισμός Αναφορών (Google Scholar & Scopus)
+
+Το workflow `.github/workflows/sync-metrics.yml` τρέχει αυτόματα **κάθε Δευτέρα** (και χειροκίνητα από **Actions → Sync Bibliometric Metrics → Run workflow**), ενημερώνει τους δείκτες στο `src/data/content/profile.json` και κάνει αυτόματα redeploy το site.
+
+Για να ενεργοποιηθεί, πρόσθεσε τα API keys στο **Settings → Secrets and variables → Actions → New repository secret**:
+
+- `SERPAPI_KEY` — Δωρεάν κλειδί από https://serpapi.com (100 αναζητήσεις/μήνα δωρεάν· η εβδομαδιαία ενημέρωση καταναλώνει μόλις 4/μήνα) για **Google Scholar** (`citations`, `h-index`, `i10-index`).
+- `SCOPUS_API_KEY` — Δωρεάν ακαδημαϊκό κλειδί από https://dev.elsevier.com για **Scopus** (`citations`, `indexed documents`, και `h-index` εφόσον υπάρχει ιδρυματική πρόσβαση).
+- `SCOPUS_INSTTOKEN` *(προαιρετικό)* — Ιδρυματικό Elsevier token (αν διατίθεται από το Π.Θ.) για πλήρη πρόσβαση στο `h-index`.
+

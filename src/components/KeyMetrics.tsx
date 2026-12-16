@@ -70,7 +70,7 @@ export function KeyMetrics() {
           </div>
         </motion.div>
         <p className="mt-2.5 text-right text-[11.5px] text-slate-500 dark:text-slate-400">
-          {t.hero.metricsFootnote}
+          {profileData.metricsFootnote?.[lang] ?? t.hero.metricsFootnote}
         </p>
       </div>
     </section>

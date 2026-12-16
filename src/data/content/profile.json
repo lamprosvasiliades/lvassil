@@ -161,6 +161,10 @@
       }
     }
   ],
+  "metricsFootnote": {
+    "en": "Bibliometric indicators as reported in CV (September 2026).",
+    "gr": "Βιβλιομετρικοί δείκτες σύμφωνα με το βιογραφικό σημείωμα (Σεπτέμβριος 2026)."
+  },
   "researchInterests": [
     {
       "en": "Deterministic, stochastic, lumped & distributed watershed hydrological modelling",
