@@ -110,15 +110,15 @@
   "metrics": [
     {
       "id": "scholar-citations",
-      "value": 4001,
+      "value": 4008,
       "suffix": "",
       "label": {
         "en": "Google Scholar Citations",
         "gr": "Αναφορές Google Scholar"
       },
       "detail": {
-        "en": "h-index: 28 · i10-index: 41",
-        "gr": "h-index: 28 · i10-index: 41"
+        "en": "h-index: 28 · i10-index: 42",
+        "gr": "h-index: 28 · i10-index: 42"
       }
     },
     {
@@ -162,8 +162,8 @@
     }
   ],
   "metricsFootnote": {
-    "en": "Bibliometric indicators automatically synced via Google Scholar (16 Dec 2026).",
-    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar (16 Δεκ 2026)."
+    "en": "Bibliometric indicators automatically synced via Google Scholar (21 Dec 2026).",
+    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar (21 Δεκ 2026)."
   },
   "researchInterests": [
     {
