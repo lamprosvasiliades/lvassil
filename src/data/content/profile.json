@@ -110,7 +110,7 @@
   "metrics": [
     {
       "id": "scholar-citations",
-      "value": 4008,
+      "value": 4011,
       "suffix": "",
       "label": {
         "en": "Google Scholar Citations",
@@ -123,15 +123,15 @@
     },
     {
       "id": "scopus-citations",
-      "value": 2150,
-      "suffix": "+",
+      "value": 2224,
+      "suffix": "",
       "label": {
         "en": "Scopus Citations",
         "gr": "Αναφορές Scopus"
       },
       "detail": {
-        "en": "h-index: 23 · >1,990 independent",
-        "gr": "h-index: 23 · >1.990 ανεξάρτητες"
+        "en": "h-index: 23 · 43 indexed docs",
+        "gr": "h-index: 23 · 43 δημοσιεύσεις Scopus"
       }
     },
     {
@@ -162,8 +162,8 @@
     }
   ],
   "metricsFootnote": {
-    "en": "Bibliometric indicators automatically synced via Google Scholar (21 Dec 2026).",
-    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar (21 Δεκ 2026)."
+    "en": "Bibliometric indicators automatically synced via Google Scholar & Scopus (22 Dec 2026).",
+    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar & Scopus (22 Δεκ 2026)."
   },
   "researchInterests": [
     {
