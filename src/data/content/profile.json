@@ -47,6 +47,89 @@
     "en": "Dr. Lampros Vasiliades is an Assistant Professor of Engineering Hydrology in the Department of Civil Engineering at the University of Thessaly, Greece, and a founding member of the Laboratory of Hydrology and Aquatic Systems Analysis. He holds a B.Sc. in Environmental Science from the University of the Aegean, an M.Sc. in Environmental Engineering from Newcastle University (UK), and a Ph.D. in Hydrology and Water Resources from the University of Thessaly. His research focuses on the analysis, modeling, and forecasting of extreme hydrological events (floods and droughts), deterministic and stochastic hydrological and hydrodynamic modeling, climate change impacts on water resources, and geoinformatics applications in hydrosystems.",
     "gr": "Ο Δρ. Λάμπρος Βασιλειάδης είναι Επίκουρος Καθηγητής με γνωστικό αντικείμενο «Τεχνική Υδρολογία» στο Τμήμα Πολιτικών Μηχανικών του Πανεπιστημίου Θεσσαλίας και ιδρυτικό μέλος του Εργαστηρίου Υδρολογίας και Ανάλυσης Υδατικών Συστημάτων. Είναι πτυχιούχος του Τμήματος Περιβάλλοντος του Πανεπιστημίου Αιγαίου, κάτοχος M.Sc. στην Περιβαλλοντική Μηχανική από το University of Newcastle Upon Tyne (Ηνωμένο Βασίλειο) και Διδακτορικού Διπλώματος στην Υδρολογία και τους Υδατικούς Πόρους από το Πανεπιστήμιο Θεσσαλίας. Το ερευνητικό του έργο εστιάζει στην ανάλυση, προσομοίωση και πρόγνωση ακραίων υδρολογικών φαινομένων (πλημμύρες και ξηρασίες), στη διαχείριση υδατικών πόρων, στις επιπτώσεις της κλιματικής αλλαγής και στις εφαρμογές ΓΣΠ και τηλεπισκόπησης σε υδροσυστήματα."
   },
+  "metrics": [
+    {
+      "id": "scholar-citations",
+      "value": 4018,
+      "label": {
+        "en": "Google Scholar Citations",
+        "gr": "Αναφορές Google Scholar"
+      },
+      "detail": {
+        "en": "h-index: 28 · i10-index: 42",
+        "gr": "h-index: 28 · i10-index: 42"
+      }
+    },
+    {
+      "id": "scopus-citations",
+      "value": 2227,
+      "label": {
+        "en": "Scopus Citations",
+        "gr": "Αναφορές Scopus"
+      },
+      "detail": {
+        "en": "h-index: 23 · 43 indexed docs",
+        "gr": "h-index: 23 · 43 δημοσιεύσεις Scopus"
+      }
+    },
+    {
+      "id": "peer-reviewed",
+      "value": 140,
+      "suffix": "+",
+      "label": {
+        "en": "Refereed Publications",
+        "gr": "Δημοσιεύσεις με Κρίση"
+      },
+      "detail": {
+        "en": "51 journals · 89 conference papers",
+        "gr": "51 περιοδικά · 89 πρακτικά συνεδρίων"
+      }
+    },
+    {
+      "id": "research-projects",
+      "value": 44,
+      "label": {
+        "en": "Research Programs",
+        "gr": "Ερευνητικά Προγράμματα"
+      },
+      "detail": {
+        "en": "Horizon 2020, Erasmus+, PRIMA, COST",
+        "gr": "Horizon 2020, Erasmus+, PRIMA, COST"
+      }
+    }
+  ],
+  "metricsFootnote": {
+    "en": "Bibliometric indicators automatically synced via Google Scholar & Scopus (28 Dec 2026).",
+    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar & Scopus (28 Δεκ 2026)."
+  },
+  "cvDocuments": [
+    {
+      "id": "cv-en",
+      "label": {
+        "en": "Short CV (English)",
+        "gr": "Σύντομο CV (Αγγλικά)"
+      },
+      "meta": {
+        "en": "PDF · Nov 2026",
+        "gr": "PDF · Νοέμβριος 2026"
+      },
+      "href": "/cv/CV_Vasiliades_short_eng_new_pubs.pdf",
+      "filename": "CV_Vasiliades_short_eng_new_pubs.pdf"
+    },
+    {
+      "id": "cv-gr",
+      "label": {
+        "en": "Full CV (Greek)",
+        "gr": "Πλήρες CV (Ελληνικά)"
+      },
+      "meta": {
+        "en": "PDF · Sept 2026 (33 pp.)",
+        "gr": "PDF · Σεπτέμβριος 2026 (33 σελ.)"
+      },
+      "href": "/cv/Lampros_gr_cv_20260910.pdf",
+      "filename": "Lampros_gr_cv_20260910.pdf"
+    }
+  ],
   "profileLinks": [
     {
       "id": "scholar",
@@ -79,92 +162,6 @@
       "url": "http://hydrolab.civ.uth.gr/"
     }
   ],
-  "cvDocuments": [
-    {
-      "id": "cv-en",
-      "label": {
-        "en": "Short CV (English)",
-        "gr": "Σύντομο CV (Αγγλικά)"
-      },
-      "meta": {
-        "en": "PDF · Nov 2026",
-        "gr": "PDF · Νοέμβριος 2026"
-      },
-      "href": "/cv/CV_Vasiliades_short_eng_new_pubs.pdf",
-      "filename": "CV_Vasiliades_short_eng_new_pubs.pdf"
-    },
-    {
-      "id": "cv-gr",
-      "label": {
-        "en": "Full CV (Greek)",
-        "gr": "Πλήρες CV (Ελληνικά)"
-      },
-      "meta": {
-        "en": "PDF · Sept 2026 (33 pp.)",
-        "gr": "PDF · Σεπτέμβριος 2026 (33 σελ.)"
-      },
-      "href": "/cv/Lampros_gr_cv_20260910.pdf",
-      "filename": "Lampros_gr_cv_20260910.pdf"
-    }
-  ],
-  "metrics": [
-    {
-      "id": "scholar-citations",
-      "value": 4018,
-      "suffix": "",
-      "label": {
-        "en": "Google Scholar Citations",
-        "gr": "Αναφορές Google Scholar"
-      },
-      "detail": {
-        "en": "h-index: 28 · i10-index: 42",
-        "gr": "h-index: 28 · i10-index: 42"
-      }
-    },
-    {
-      "id": "scopus-citations",
-      "value": 2227,
-      "suffix": "",
-      "label": {
-        "en": "Scopus Citations",
-        "gr": "Αναφορές Scopus"
-      },
-      "detail": {
-        "en": "h-index: 23 · 43 indexed docs",
-        "gr": "h-index: 23 · 43 δημοσιεύσεις Scopus"
-      }
-    },
-    {
-      "id": "peer-reviewed",
-      "value": 140,
-      "suffix": "+",
-      "label": {
-        "en": "Refereed Publications",
-        "gr": "Δημοσιεύσεις με Κρίση"
-      },
-      "detail": {
-        "en": "51 journals · 89 conference papers",
-        "gr": "51 περιοδικά · 89 πρακτικά συνεδρίων"
-      }
-    },
-    {
-      "id": "research-projects",
-      "value": 44,
-      "suffix": "",
-      "label": {
-        "en": "Research Programs",
-        "gr": "Ερευνητικά Προγράμματα"
-      },
-      "detail": {
-        "en": "Horizon 2020, Erasmus+, PRIMA, COST",
-        "gr": "Horizon 2020, Erasmus+, PRIMA, COST"
-      }
-    }
-  ],
-  "metricsFootnote": {
-    "en": "Bibliometric indicators automatically synced via Google Scholar & Scopus (28 Dec 2026).",
-    "gr": "Βιβλιομετρικοί δείκτες ενημερωμένοι αυτόματα από Google Scholar & Scopus (28 Δεκ 2026)."
-  },
   "researchInterests": [
     {
       "en": "Deterministic, stochastic, lumped & distributed watershed hydrological modelling",
@@ -175,7 +172,7 @@
       "gr": "Μεθοδολογίες εκτίμησης πλημμυρικών απορροών και ξηρασιών"
     },
     {
-      "en": "Hydraulic & hydrodynamic modelling of mountainous, peri-urban and urban streams",
+      "en": "Hydraulic & hydrodynamic modelling of mountainous, rural and urban streams",
       "gr": "Υδραυλική-υδροδυναμική προσομοίωση υδατορεμάτων ορεινών, ημιαστικών και αστικών περιοχών"
     },
     {
@@ -196,19 +193,19 @@
     },
     {
       "en": "Integrated water resources management",
-      "gr": "Διαχείριση υδατικών πόρων"
+      "gr": "Ολοκληρωμένη διαχείριση υδατικών πόρων"
     },
     {
-      "en": "Spatiotemporal distribution analysis of hydrometeorological parameters",
-      "gr": "Ανάλυση χωρικής και χρονικής κατανομής υδρο-μετεωρολογικών παραμέτρων"
+      "en": "Spatiotemporal analysis and modelling of hydrometeorological variables",
+      "gr": "Xωροχρονική ανάλυση και προσομοίωση υδρομετεωρολογικών μεταβλητών"
     },
     {
       "en": "Analysis, design, and operational simulation of hydraulic works & reservoirs",
       "gr": "Ανάλυση, σχεδιασμός και προσομοίωση της λειτουργίας υδροτεχνικών έργων"
     },
     {
-      "en": "Water quality & runoff contamination modelling with distributed models",
-      "gr": "Ανάλυση και προσομοίωση ποιοτικών χαρακτηριστικών απορροής με χρήση κατανεμημένων υδρολογικών και υδραυλικών μοντέλων"
+      "en": "Water quality & runoff modelling with distributed models",
+      "gr": "Προσομοίωση ποιοτικών  μεταβλητών με χρήση κατανεμημένων υδρολογικών και υδραυλικών μοντέλων"
     },
     {
       "en": "Analysis and modelling of natural environmental hazards",
