@@ -1,168 +1,177 @@
 {
   "editorialBoards": [
     {
-      "id": "ed-water",
       "journal": "Water (MDPI)",
       "period": {
         "en": "2018 – Present",
         "gr": "2018 – Σήμερα"
       },
-      "url": "http://www.mdpi.com/journal/water/editors"
+      "url": "http://www.mdpi.com/journal/water/editors",
+      "id": "ed-water"
     },
     {
-      "id": "ed-earth",
       "journal": "Earth (MDPI)",
       "period": {
         "en": "2020 – Present",
         "gr": "2020 – Σήμερα"
       },
-      "url": "https://www.mdpi.com/journal/earth/editors"
+      "url": "https://www.mdpi.com/journal/earth/editors",
+      "id": "ed-earth"
     },
     {
-      "id": "ed-frontiers",
       "journal": "Frontiers in Environmental Science",
       "period": {
         "en": "2021 – Present",
         "gr": "2021 – Σήμερα"
       },
-      "url": "https://www.frontiersin.org/journals/environmental-science/editors"
+      "url": "https://www.frontiersin.org/journals/environmental-science/editors",
+      "id": "ed-frontiers"
     },
     {
-      "id": "ed-hee",
       "journal": "Hydroecology and Engineering (SciePublish)",
       "period": {
         "en": "2024 – Present",
         "gr": "2024 – Σήμερα"
       },
-      "url": "https://www.sciepublish.com/journals/hee/editors"
+      "url": "https://www.sciepublish.com/journals/hee/editors",
+      "id": "ed-hee"
+    },
+    {
+      "journal": "Stochastic Environmental Research and Risk Assessment",
+      "period": {
+        "en": "2026-Present",
+        "gr": "2026-Σήμερα"
+      },
+      "url": "https://www.springer.com/journal/477",
+      "id": "ed-serra"
     }
   ],
   "specialIssues": [
     {
-      "id": "si-1",
       "journal": "Water (MDPI)",
       "title": "Hydrological Hazards: Modelling, Monitoring, Management and Mitigation Measures",
-      "url": "https://www.mdpi.com/journal/water/special_issues/2SONI9LA3J"
+      "url": "https://www.mdpi.com/journal/water/special_issues/2SONI9LA3J",
+      "id": "si-1"
     },
     {
-      "id": "si-2",
       "journal": "Water (MDPI)",
       "title": "Understanding, Modelling and Mitigating Flood, Drought and other Extreme Weather Events",
-      "url": "https://www.mdpi.com/journal/water/special_issues/flood_drought_extreme_weather"
+      "url": "https://www.mdpi.com/journal/water/special_issues/flood_drought_extreme_weather",
+      "id": "si-2"
     },
     {
-      "id": "si-3",
       "journal": "Water (MDPI)",
       "title": "Hydrological and Hydro-Meteorological Extremes and Related Risk and Uncertainty",
-      "url": "https://www.mdpi.com/journal/water/special_issues/hydrological_hydrometeorological_extremes"
+      "url": "https://www.mdpi.com/journal/water/special_issues/hydrological_hydrometeorological_extremes",
+      "id": "si-3"
     },
     {
-      "id": "si-4",
       "journal": "Sustainability (MDPI)",
       "title": "Natural Disasters: Modelling, Monitoring, Management and Mitigation Procedures",
-      "url": "https://www.mdpi.com/journal/sustainability/special_issues/WBTTWT024F"
+      "url": "https://www.mdpi.com/journal/sustainability/special_issues/WBTTWT024F",
+      "id": "si-4"
     },
     {
-      "id": "si-5",
       "journal": "Frontiers in Water",
       "title": "Innovations in Water Management and Hydrological Insights from Integration of On-Farm Strategies and Remote Sensing",
-      "url": "https://www.frontiersin.org/research-topics/59009/innovations-in-water-management-and-hydrological-insights-from-integration-of-on-farm-strategies-and-remote-sensing"
+      "url": "https://www.frontiersin.org/research-topics/59009/innovations-in-water-management-and-hydrological-insights-from-integration-of-on-farm-strategies-and-remote-sensing",
+      "id": "si-5"
     }
   ],
   "costActions": [
     {
-      "id": "cost-ca15206",
       "code": "COST CA15206",
       "title": "Payments for Ecosystem Services (Forests for Water) (PES)",
       "role": {
         "en": "Substitute National Representative for Greece",
         "gr": "Αναπληρωματικός Εθνικός Εκπρόσωπος Ελλάδας"
       },
-      "period": "2016–2020"
+      "period": "2016–2020",
+      "id": "cost-ca15206"
     },
     {
-      "id": "cost-es1404",
       "code": "COST ES1404",
       "title": "A European network for a harmonised monitoring of snow for the benefit of climate change scenarios, hydrology and numerical weather prediction (Harmosnow)",
       "role": {
         "en": "National Representative for Greece",
         "gr": "Εθνικός Εκπρόσωπος Ελλάδας"
       },
-      "period": "2016–2018"
+      "period": "2016–2018",
+      "id": "cost-es1404"
     },
     {
-      "id": "cost-es0901",
       "code": "COST ES0901",
       "title": "National Procedures for Flood Frequency Analysis (FloodFreq)",
       "role": {
         "en": "Substitute National Representative for Greece",
         "gr": "Αναπληρωματικός Εθνικός Εκπρόσωπος Ελλάδας"
       },
-      "period": "2011–2014"
+      "period": "2011–2014",
+      "id": "cost-es0901"
     }
   ],
   "conferenceCommittees": [
     {
-      "id": "conf-2026-ecws10",
       "year": 2026,
       "title": "10th International Electronic Conference on Water Sciences: \"Innovations in Water Sciences for Managing Water-Related Risks and Vulnerable Water Systems\"",
-      "dateLocation": "24–27 November 2026"
+      "dateLocation": "24–27 November 2026",
+      "id": "conf-2026-ecws10"
     },
     {
-      "id": "conf-2026-iocea",
       "year": 2026,
       "title": "1st International Online Conference on Earth Science (IOCEA 2026)",
-      "dateLocation": "2–4 September 2026"
+      "dateLocation": "2–4 September 2026",
+      "id": "conf-2026-iocea"
     },
     {
-      "id": "conf-2026-iconhic",
       "year": 2026,
       "title": "International Conference ICONHIC 2026 — Special Session \"Disasters in Thessaly after Daniel and Elias storms\"",
-      "dateLocation": "29 June – 2 July 2026 · Chania, Greece"
+      "dateLocation": "29 June – 2 July 2026 · Chania, Greece",
+      "id": "conf-2026-iconhic"
     },
     {
-      "id": "conf-2025-ecws9",
       "year": 2025,
       "title": "9th International Electronic Conference on Water Sciences: \"Recent Advances in Water Sciences under a Variable and Changing Environment\"",
-      "dateLocation": "11–14 November 2025"
+      "dateLocation": "11–14 November 2025",
+      "id": "conf-2025-ecws9"
     },
     {
-      "id": "conf-2024-ecws8",
       "year": 2024,
       "title": "8th International Electronic Conference on Water Sciences: \"Innovative Trends to Reshape the Water Science, Technology and Engineering\"",
-      "dateLocation": "14–16 October 2024"
+      "dateLocation": "14–16 October 2024",
+      "id": "conf-2024-ecws8"
     },
     {
-      "id": "conf-2023-ecws7",
       "year": 2023,
       "title": "7th International Electronic Conference on Water Sciences: \"Adaptive Water Resources Management in an Era of Changing Climatic, Environmental and Social Conditions\"",
       "dateLocation": "March 2023",
-      "url": "https://ecws-7.sciforum.net/"
+      "url": "https://ecws-7.sciforum.net/",
+      "id": "conf-2023-ecws7"
     },
     {
-      "id": "conf-2018-ecws3",
       "year": 2018,
       "title": "3rd International Electronic Conference on Water Sciences: \"Hydrological Extremes and Related Risk and Uncertainty\"",
       "dateLocation": "November 2018",
-      "url": "https://sciforum.net/conference/ECWS-3"
+      "url": "https://sciforum.net/conference/ECWS-3",
+      "id": "conf-2018-ecws3"
     },
     {
-      "id": "conf-2012-volos",
       "year": 2012,
       "title": "International Conference on Advanced Methods for Flood Estimation in a Variable and Changing Environment",
-      "dateLocation": "October 2012 · Volos, Greece"
+      "dateLocation": "October 2012 · Volos, Greece",
+      "id": "conf-2012-volos"
     },
     {
-      "id": "conf-2006-hydromedon",
       "year": 2006,
       "title": "Δίκτυο «υδροΜΕΔΩΝ» — 3η Πανελλήνια Ημερίδα Υδρολογίας και Υδατικών Πόρων",
-      "dateLocation": "3 November 2006 · Volos, Greece"
+      "dateLocation": "3 November 2006 · Volos, Greece",
+      "id": "conf-2006-hydromedon"
     },
     {
-      "id": "conf-2003-gis",
       "year": 2003,
       "title": "International Symposium on Geographical Information Systems and Remote Sensing: Environmental Applications",
-      "dateLocation": "November 2003 · Volos, Greece"
+      "dateLocation": "November 2003 · Volos, Greece",
+      "id": "conf-2003-gis"
     }
   ],
   "reviewerJournals": [
@@ -292,7 +301,6 @@
   ],
   "skillGroups": [
     {
-      "id": "hydro-modelling",
       "title": {
         "en": "Hydrological, Hydraulic & Groundwater Modelling",
         "gr": "Υδρολογική, Υδραυλική & Υπόγεια Προσομοίωση"
@@ -309,10 +317,10 @@
         "EPANET",
         "MODFLOW",
         "UBC Watershed Model"
-      ]
+      ],
+      "id": "hydro-modelling"
     },
     {
-      "id": "gis-cad",
       "title": {
         "en": "GIS, Remote Sensing & CAD",
         "gr": "ΓΣΠ (GIS), Τηλεπισκόπηση & CAD"
@@ -321,10 +329,10 @@
         "ArcGIS",
         "QGIS",
         "AutoCAD"
-      ]
+      ],
+      "id": "gis-cad"
     },
     {
-      "id": "programming",
       "title": {
         "en": "Programming & Scientific Computing",
         "gr": "Γλώσσες Προγραμματισμού & Ανάλυση Δεδομένων"
@@ -334,10 +342,10 @@
         "MATLAB",
         "Fortran",
         "Visual Basic"
-      ]
+      ],
+      "id": "programming"
     },
     {
-      "id": "office",
       "title": {
         "en": "Productivity & Office Suites",
         "gr": "Αυτοματισμός Γραφείου"
@@ -345,7 +353,8 @@
       "items": [
         "Microsoft Office",
         "LibreOffice"
-      ]
+      ],
+      "id": "office"
     }
   ],
   "languagesList": [
