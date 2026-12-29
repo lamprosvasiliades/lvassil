@@ -129,7 +129,6 @@ export interface UiStrings {
     title: string;
     subtitle: string;
     departmentLine: string;
-    updatedNote: string;
     backToTop: string;
   };
   common: {
@@ -277,7 +276,6 @@ export const uiText: Record<Language, UiStrings> = {
         'For research collaborations, postgraduate supervision, peer review inquiries, or full academic dossiers.',
       departmentLine:
         'Laboratory of Hydrology and Aquatic Systems Analysis · Department of Civil Engineering, University of Thessaly',
-      updatedNote: 'Data compiled exclusively from official CV records (Sept–Nov 2026).',
       backToTop: 'Back to top',
     },
     common: {
@@ -423,7 +421,6 @@ export const uiText: Record<Language, UiStrings> = {
         'Για ερευνητικές συνεργασίες, επίβλεψη μεταπτυχιακών/διδακτορικών εργασιών, επιστημονική κρίση ή αναλυτικό βιογραφικό.',
       departmentLine:
         'Εργαστήριο Υδρολογίας και Ανάλυσης Υδατικών Συστημάτων · Τμήμα Πολιτικών Μηχανικών, Πανεπιστήμιο Θεσσαλίας',
-      updatedNote: 'Τα δεδομένα αντλήθηκαν αποκλειστικά από τα επίσημα αρχεία βιογραφικού (Σεπτ.–Νοέμ. 2026).',
       backToTop: 'Επιστροφή στην κορυφή',
     },
     common: {

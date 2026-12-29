@@ -142,12 +142,9 @@ export function Footer() {
 
         {/* Bottom Copyright & Back to Top */}
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
-          <div className="space-y-1">
-            <p className="font-medium text-slate-700 dark:text-slate-300">
-              {profileData.honorificTitle[lang]} · {t.footer.departmentLine}
-            </p>
-            <p>{t.footer.updatedNote}</p>
-          </div>
+          <p className="font-medium text-slate-700 dark:text-slate-300">
+            {profileData.honorificTitle[lang]} · {t.footer.departmentLine}
+          </p>
 
           <a
             href="#overview"
